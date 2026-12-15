@@ -1,0 +1,25 @@
+# Dependencies and generated output
+node_modules/
+out/
+dist/
+coverage/
+.vscode-test/
+
+# Packaged extension
+*.vsix
+
+# Local secrets and environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Generated webview compiler output
+webview-ui/src/App.js
+webview-ui/src/App.js.map
+webview-ui/src/main.js
+webview-ui/src/main.js.map
+webview-ui/vite.config.js
+webview-ui/vite.config.js.map

@@ -1,0 +1,59 @@
+{
+  "name": "reposcope",
+  "displayName": "RepoScope",
+  "description": "Explore JavaScript and TypeScript dependencies, circular imports, and change impact in VS Code.",
+  "version": "0.0.4",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aryanmalhotraug25-hash/RepoScope.git"
+  },
+  "engines": {
+    "vscode": "^1.150.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:reposcope.analyzeWorkspace",
+    "onCommand:reposcope.openDashboard"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "reposcope.analyzeWorkspace",
+        "title": "RepoScope: Analyze Workspace"
+      },
+      {
+        "command": "reposcope.openDashboard",
+        "title": "RepoScope: Open Dashboard"
+      }
+    ]
+  },
+  "scripts": {
+    "vscode:prepublish": "npm run compile",
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "pretest": "npm run compile && npm run lint && npm run test:unit",
+    "lint": "eslint src",
+    "test": "vscode-test",
+    "test:unit": "vitest run"
+  },
+  "devDependencies": {
+    "@types/mocha": "^10.0.10",
+    "@types/node": "24.x",
+    "@types/vscode": "^1.150.0",
+    "@vscode/test-cli": "^0.0.15",
+    "@vscode/test-electron": "^3.0.0",
+    "eslint": "^10.5.0",
+    "typescript-eslint": "^8.61.1",
+    "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "diff": "^8.0.4",
+    "serialize-javascript": "^7.0.6"
+  },
+  "dependencies": {
+    "typescript": "^6.0.3"
+  }
+}

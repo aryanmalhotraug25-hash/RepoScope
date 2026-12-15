@@ -1,0 +1,15 @@
+.vscode/**
+.vscode-test/**
+.git/**
+.github/**
+src/**
+test/**
+tests/**
+out/test/**
+webview-ui/**
+coverage/**
+*.vsix
+*.tsbuildinfo
+tsconfig*.json
+vitest.config.*
+eslint.config.*
