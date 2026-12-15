@@ -1129,3 +1129,13 @@
     animation-iteration-count: 1 !important;
   }
 }
+
+.brand-logo {
+  display: block;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 auto;
+  border-radius: 9px;
+  object-fit: cover;
+  box-shadow: 0 4px 14px #50cdbb33;
+}

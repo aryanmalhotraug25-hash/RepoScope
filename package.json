@@ -2,7 +2,8 @@
   "name": "reposcope",
   "displayName": "RepoScope",
   "description": "Explore JavaScript and TypeScript dependencies, circular imports, and change impact in VS Code.",
-  "version": "0.0.4",
+  "version": "0.0.5",
+  "icon": "media/icon.png",
   "repository": {
     "type": "git",
     "url": "https://github.com/aryanmalhotraug25-hash/RepoScope.git"

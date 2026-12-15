@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import GraphCanvas from './components/GraphCanvas';
 import './App.css';
+import repoScopeIcon from './assets/icon.png';
 
 type FileRecord = {
   id: string;
@@ -387,7 +388,7 @@ function App() {
     <div className="app-shell">
       <aside className="sidebar">
         <div className="brand">
-          <span className="brand-mark">R</span>
+          <img className="brand-logo" src={repoScopeIcon} alt="RepoScope" />
           <span>RepoScope</span>
         </div>
 

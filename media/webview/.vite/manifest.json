@@ -1,11 +1,18 @@
 {
   "index.html": {
-    "file": "assets/index-4tUF1YCD.js",
+    "file": "assets/index-Zr442Kbr.js",
     "name": "index",
     "src": "index.html",
     "isEntry": true,
     "css": [
-      "assets/index-BCU3urXW.css"
+      "assets/index-BkCwYSR4.css"
+    ],
+    "assets": [
+      "assets/icon-DieOfEUO.png"
     ]
+  },
+  "src/assets/icon.png": {
+    "file": "assets/icon-DieOfEUO.png",
+    "src": "src/assets/icon.png"
   }
 }
