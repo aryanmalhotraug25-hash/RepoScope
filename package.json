@@ -4,6 +4,8 @@
   "description": "Explore JavaScript and TypeScript dependencies, circular imports, and change impact in VS Code.",
   "version": "0.0.5",
   "icon": "media/icon.png",
+  "publisher": "AryanMalhotra",
+  "license": "SEE LICENSE IN LICENSE.txt",
   "repository": {
     "type": "git",
     "url": "https://github.com/aryanmalhotraug25-hash/RepoScope.git"
