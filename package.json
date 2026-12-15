@@ -1,6 +1,6 @@
 {
-  "name": "reposcope",
-  "displayName": "RepoScope",
+  "name": "reposcope-js-dependency-graph",
+  "displayName": "RepoScope Dependency Explorer",
   "description": "Explore JavaScript and TypeScript dependencies, circular imports, and change impact in VS Code.",
   "version": "0.0.5",
   "icon": "media/icon.png",
